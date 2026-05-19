@@ -1,0 +1,47 @@
+<svg width="1600" height="2200" viewBox="0 0 1600 2200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mist" x1="800" y1="1240" x2="800" y2="2200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8ECFF" stop-opacity="0"/>
+      <stop offset="0.38" stop-color="#C7E0FF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8FB3E5" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="far-range" x1="800" y1="980" x2="800" y2="1880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BCD6FF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#6D90C7" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="mid-range" x1="800" y1="1220" x2="800" y2="2020" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A7C5F4" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#41679E" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="near-range" x1="800" y1="1440" x2="800" y2="2200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7EA6D8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#18375E" stop-opacity="0.74"/>
+    </linearGradient>
+    <radialGradient id="glow-left" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(284 1540) rotate(90) scale(214 382)">
+      <stop stop-color="#E8F6FF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#E8F6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-right" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1228 1488) rotate(90) scale(228 420)">
+      <stop stop-color="#DBF0FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#DBF0FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft-blur" x="-120" y="1160" width="1840" height="1120" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#soft-blur)" opacity="0.62">
+    <ellipse cx="280" cy="1780" rx="338" ry="132" fill="url(#glow-left)"/>
+    <ellipse cx="816" cy="1904" rx="522" ry="164" fill="#B2D4FF" fill-opacity="0.18"/>
+    <ellipse cx="1232" cy="1758" rx="368" ry="144" fill="url(#glow-right)"/>
+  </g>
+
+  <path d="M0 1222C92 1178 188 1128 286 1056C394 976 484 884 598 894C708 904 776 1016 900 1032C1016 1048 1134 978 1246 950C1362 920 1484 948 1600 1006V2200H0V1222Z" fill="url(#far-range)"/>
+  <path d="M0 1424C130 1348 244 1322 354 1340C490 1362 596 1462 730 1480C886 1500 1030 1392 1168 1314C1300 1238 1440 1186 1600 1162V2200H0V1424Z" fill="url(#mid-range)"/>
+  <path d="M0 1606C118 1542 244 1506 370 1524C520 1548 642 1652 794 1680C978 1712 1140 1622 1280 1542C1402 1472 1510 1418 1600 1398V2200H0V1606Z" fill="url(#near-range)"/>
+
+  <path d="M122 1444C264 1394 386 1378 512 1400C652 1424 766 1490 900 1506C1048 1524 1176 1478 1314 1408C1408 1360 1488 1324 1560 1298" stroke="#F2FAFF" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
+  <path d="M72 1642C214 1586 330 1566 452 1586C608 1612 740 1700 896 1720C1042 1738 1182 1688 1320 1616C1404 1572 1478 1532 1542 1496" stroke="#D6EBFF" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="0" y="1260" width="1600" height="940" fill="url(#mist)"/>
+</svg>

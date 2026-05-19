@@ -1,0 +1,56 @@
+<svg width="1200" height="640" viewBox="0 0 1200 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAF8FF"/>
+      <stop offset="0.55" stop-color="#EEF6FF"/>
+      <stop offset="1" stop-color="#E3F2FF"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 210) rotate(90) scale(180 220)">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.48" stop-color="#EAF7FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#EAF7FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lotusA" x1="600" y1="108" x2="600" y2="252" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7C9FF"/>
+      <stop offset="1" stop-color="#A8B6FF"/>
+    </linearGradient>
+    <linearGradient id="lotusB" x1="600" y1="116" x2="600" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8F5F1"/>
+      <stop offset="1" stop-color="#90D7E7"/>
+    </linearGradient>
+    <filter id="mist" x="-80" y="-80" width="1360" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <rect width="1200" height="640" fill="url(#halo)"/>
+
+  <g filter="url(#mist)" opacity="0.52">
+    <ellipse cx="220" cy="196" rx="160" ry="44" fill="#FFFFFF"/>
+    <ellipse cx="996" cy="214" rx="190" ry="50" fill="#FFFFFF"/>
+    <ellipse cx="620" cy="440" rx="340" ry="78" fill="#D8F1FF"/>
+    <ellipse cx="500" cy="562" rx="460" ry="94" fill="#E7F5FF"/>
+  </g>
+
+  <g opacity="0.46">
+    <path d="M0 334C102 296 190 278 292 284C392 290 476 316 578 320C670 324 740 306 842 286C938 268 1036 258 1200 282" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 370C96 338 172 326 266 330C374 336 468 360 576 364C684 368 786 346 878 328C964 312 1056 306 1200 326" stroke="#D8EFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 404C120 372 210 364 324 372C430 380 518 402 614 410C716 418 812 406 900 390C1004 372 1086 364 1200 376" stroke="#CBE5FF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <circle cx="600" cy="206" r="88" fill="#F6FDFF" fill-opacity="0.72"/>
+
+  <path d="M600 112C637 144 654 184 654 236C654 238 654 242 652 246C624 228 608 198 600 154C592 198 576 228 548 246C546 242 546 238 546 236C546 184 563 144 600 112Z" fill="url(#lotusA)"/>
+  <path d="M600 146C650 168 684 212 700 278C662 294 628 302 600 302C572 302 538 294 500 278C516 212 550 168 600 146Z" fill="url(#lotusB)"/>
+  <path d="M504 158C540 172 564 198 578 238C548 264 518 276 490 276C464 276 442 270 420 254C436 212 464 180 504 158Z" fill="#DDD4FF"/>
+  <path d="M696 158C736 180 764 212 780 254C758 270 736 276 710 276C682 276 652 264 622 238C636 198 660 172 696 158Z" fill="#C8F0EC"/>
+
+  <g opacity="0.72">
+    <circle cx="186" cy="136" r="5" fill="white"/>
+    <circle cx="262" cy="210" r="3.5" fill="white"/>
+    <circle cx="940" cy="134" r="5" fill="white"/>
+    <circle cx="1028" cy="196" r="3.5" fill="white"/>
+    <circle cx="688" cy="92" r="3" fill="white"/>
+  </g>
+</svg>

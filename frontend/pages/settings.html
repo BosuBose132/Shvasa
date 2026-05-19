@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings | Shvasa</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="pb-28 text-slate-900" data-page="settings">
+    <div class="ambient-gradient"></div>
+    <main class="mx-auto min-h-screen max-w-3xl px-5 pb-10 pt-5 sm:px-6">
+      <div data-topbar></div>
+
+      <section class="glass-card mt-6 rounded-[2.25rem] p-6 sm:p-8">
+        <p class="kicker text-sm">Tune the experience</p>
+
+        <div class="art-banner mt-5 rounded-[1.9rem]">
+          <img src="/assets/celestial-grove.svg" alt="Soft moonlit mountains and a calm forest in blue night tones" class="banner-image" decoding="async" />
+        </div>
+
+        <form id="settings-form" class="mt-6 space-y-5">
+          <label class="block">
+            <span class="mb-2 block text-sm font-semibold text-slate-700">Full name</span>
+            <input name="name" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+          </label>
+          <label class="block">
+            <span class="mb-2 block text-sm font-semibold text-slate-700">Preferred name</span>
+            <input name="preferredName" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+          </label>
+          <label class="block">
+            <span class="mb-2 block text-sm font-semibold text-slate-700">Preferred home mode</span>
+            <select name="preferredHomeMode" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition">
+              <option value="balanced">Balanced</option>
+              <option value="breathing">Breathing first</option>
+              <option value="grounding">Grounding first</option>
+              <option value="sleep">Sleep support</option>
+              <option value="task-reset">Task reset</option>
+            </select>
+          </label>
+
+          <label class="flex items-start gap-4 rounded-[1.75rem] bg-white/70 p-5">
+            <input name="sleepFocusAtNight" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-slate-950" />
+            <span>
+              <span class="block text-sm font-semibold text-slate-900">Prioritize low-stimulation support at night</span>
+              <span class="mt-2 block text-sm leading-7 text-slate-600">Useful if anxiety often shows up near bedtime or during overnight wakeups.</span>
+            </span>
+          </label>
+
+          <label class="flex items-start gap-4 rounded-[1.75rem] bg-white/70 p-5">
+            <input name="reducedMotion" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-slate-950" />
+            <span>
+              <span class="block text-sm font-semibold text-slate-900">Reduced motion</span>
+              <span class="mt-2 block text-sm leading-7 text-slate-600">Keep transitions and breathing movement subtler.</span>
+            </span>
+          </label>
+
+          <div class="rounded-[1.75rem] bg-amber-50 p-5 text-sm leading-7 text-amber-900">
+            Shvasa is not a replacement for therapy, medical care, or emergency support.
+          </div>
+
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <button type="submit" class="primary-button rounded-[1.5rem] px-5 py-4 text-sm font-semibold text-white transition hover:-translate-y-0.5">
+              Save settings
+            </button>
+            <button id="settings-logout" type="button" class="secondary-button rounded-[1.5rem] px-5 py-4 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5">
+              Logout
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <div data-bottom-nav></div>
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/settings.js"></script>
+  </body>
+</html>

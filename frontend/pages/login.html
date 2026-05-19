@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Shvasa</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="text-slate-900" data-page="auth-login">
+    <div class="ambient-gradient"></div>
+
+    <main class="mobile-stage mx-auto min-h-screen px-4 pb-12 pt-4">
+      <div class="topbar-minimal">
+        <a href="/" class="icon-button" aria-label="Back">
+          <span data-auth-icon="back"></span>
+        </a>
+        <a href="/" class="brand-wordmark brand-wordmark--glow text-[2rem] leading-none">Shvasa</a>
+        <span class="icon-button opacity-0" aria-hidden="true"></span>
+      </div>
+
+      <section class="auth-shell mt-5">
+        <div class="text-center">
+          <div class="lotus-halo lotus-halo--hero mx-auto">
+            <span class="brand-mark" data-auth-icon="lotus"></span>
+          </div>
+          <p class="kicker mt-4 text-[11px]">Welcome back</p>
+          <h1 class="display-font mt-3 text-[3rem] leading-[0.92] text-slate-950">Come back to calm.</h1>
+          <p class="mt-4 text-sm leading-7 text-slate-600">Your breathing tools, trusted contacts, and progress are waiting for you.</p>
+        </div>
+
+        <div class="hero-scene mt-5">
+          <img src="/assets/celestial-grove.svg" alt="Moonlit mountains, quiet trees, and gentle mist" class="scene-image" decoding="async" />
+          <div class="scene-wave"></div>
+          <div class="scene-line"></div>
+        </div>
+
+        <form class="mt-6 space-y-4" data-auth-form="login">
+          <label class="block">
+            <span class="mb-2 block text-sm font-semibold text-slate-700">Email</span>
+            <input type="email" name="email" required class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+          </label>
+          <label class="block">
+            <span class="mb-2 block text-sm font-semibold text-slate-700">Password</span>
+            <input type="password" name="password" required class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+          </label>
+          <p data-form-error class="min-h-[1.5rem] text-sm font-medium text-rose-600"></p>
+          <button type="submit" class="primary-button w-full rounded-[1.5rem] px-5 py-4 text-sm font-semibold text-white transition hover:-translate-y-0.5">
+            Enter Shvasa
+          </button>
+        </form>
+
+        <div class="auth-note mt-5 rounded-[1.7rem] px-4 py-4">
+          <div class="flex items-center gap-3">
+            <span class="calm-option-icon" data-auth-icon="shield"></span>
+            <p class="text-sm leading-6 text-slate-700">Private, gentle, and built for fast support when your nervous system needs less noise.</p>
+          </div>
+        </div>
+
+        <p class="mt-5 text-center text-sm text-slate-600">
+          Need an account?
+          <a href="/pages/signup.html" class="font-semibold text-slate-950 underline-offset-4 hover:underline">Create one</a>
+        </p>
+      </section>
+    </main>
+
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/auth.js"></script>
+  </body>
+</html>

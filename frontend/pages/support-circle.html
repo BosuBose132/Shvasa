@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support Circle | Shvasa</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="text-slate-900" data-page="support-circle">
+    <div class="ambient-gradient"></div>
+
+    <main class="mobile-stage relative mx-auto min-h-screen px-4 pb-10 pt-4">
+      <div data-topbar></div>
+
+      <section class="guided-shell mt-6 text-center text-white">
+        <p class="kicker text-[11px]">Support circle</p>
+        <h1 class="display-font mt-3 text-[3rem] leading-[0.94] text-white">You do not have to carry this moment alone.</h1>
+        <p class="mx-auto mt-4 max-w-sm text-sm leading-7 text-white/74">Choose a message that feels easy to send, or just stay here with the reminder that help can be simple.</p>
+
+        <div id="support-stage" class="guided-stage mt-8 text-left">
+          <div class="guided-meta">
+            <span>Reach out softly</span>
+            <span>Optional, not required</span>
+          </div>
+
+          <div id="support-contact-strip" class="guided-note mt-5">Loading your trusted contacts...</div>
+          <div id="support-template-grid" class="support-message-grid mt-5"></div>
+
+          <div class="mt-5 grid gap-3">
+            <a href="/pages/contacts.html" class="secondary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-slate-700">
+              Manage trusted contacts
+            </a>
+            <button id="support-finish" type="button" class="primary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-white">
+              Continue
+            </button>
+          </div>
+        </div>
+
+        <a href="/pages/crisis-support.html" class="guided-support-link mt-5 inline-flex">Need urgent help now?</a>
+
+        <div id="support-complete" class="guided-complete hidden mt-8">
+          <div class="guided-stage text-left">
+            <p class="kicker text-[11px]">Support recorded</p>
+            <h2 class="display-font mt-3 text-[2.4rem] leading-[0.98] text-white">A small reach still counts.</h2>
+            <p class="mt-4 text-sm leading-7 text-white/70">You do not have to explain everything to be worthy of support. Keep the next minute gentle.</p>
+            <div class="mt-6 grid gap-3">
+              <a href="/pages/session-feedback.html" class="primary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-white">
+                Go to feedback
+              </a>
+              <a href="/pages/sand-therapy.html?mode=gentle" class="secondary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-slate-700">
+                Try sand therapy
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/supportCircle.js"></script>
+  </body>
+</html>

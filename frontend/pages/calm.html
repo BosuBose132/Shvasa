@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shvasa | Calm Me Now</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="pb-28 text-slate-900" data-page="calm">
+    <div class="ambient-gradient"></div>
+
+    <main class="mobile-stage mx-auto min-h-screen px-4 pb-10 pt-4">
+      <div data-topbar></div>
+
+      <section class="selection-shell mt-5 rounded-[2.3rem] px-5 py-6">
+        <div class="text-center">
+          <div class="lotus-halo lotus-halo--hero mx-auto">
+            <span class="brand-mark" data-calm-icon="lotus"></span>
+          </div>
+          <h1 class="display-font mt-4 text-[3.2rem] leading-[0.95] text-slate-950">What are you feeling right now?</h1>
+          <p class="mt-4 text-base leading-7 text-slate-600">It's okay to feel this way.</p>
+          <p class="text-base leading-7 text-slate-600">You're not alone.</p>
+        </div>
+
+        <div class="art-banner mt-6">
+          <img src="/assets/celestial-grove.svg" alt="Moonlit mountains, trees, and gentle mist" class="banner-image" decoding="async" />
+        </div>
+
+        <div class="pill-list mt-7">
+          <button data-anxiety-option="heart_racing" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="heart_racing"></span>
+              <span class="display-font text-[1.6rem] leading-none text-slate-950">My heart is racing</span>
+            </span>
+            <span class="chevron" data-calm-chevron="heart_racing"></span>
+          </button>
+          <button data-anxiety-option="overthinking" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="overthinking"></span>
+              <span class="display-font text-[1.6rem] leading-none text-slate-950">I am overthinking</span>
+            </span>
+            <span class="chevron" data-calm-chevron="overthinking"></span>
+          </button>
+          <button data-anxiety-option="panic" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="panic"></span>
+              <span class="display-font text-[1.6rem] leading-none text-slate-950">I feel panic</span>
+            </span>
+            <span class="chevron" data-calm-chevron="panic"></span>
+          </button>
+          <button data-anxiety-option="crying" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="crying"></span>
+              <span class="display-font text-[1.6rem] leading-none text-slate-950">I feel like crying</span>
+            </span>
+            <span class="chevron" data-calm-chevron="crying"></span>
+          </button>
+          <button data-anxiety-option="lonely" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="lonely"></span>
+              <span class="display-font text-[1.6rem] leading-none text-slate-950">I feel lonely</span>
+            </span>
+            <span class="chevron" data-calm-chevron="lonely"></span>
+          </button>
+          <button data-anxiety-option="cannot_sleep" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="cannot_sleep"></span>
+              <span class="display-font text-[1.6rem] leading-none text-slate-950">I cannot sleep</span>
+            </span>
+            <span class="chevron" data-calm-chevron="cannot_sleep"></span>
+          </button>
+          <button data-anxiety-option="work_stress" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="work_stress"></span>
+              <span class="display-font text-[1.32rem] leading-[1.04] text-slate-950">I feel stressed about work or studies</span>
+            </span>
+            <span class="chevron" data-calm-chevron="work_stress"></span>
+          </button>
+          <button data-anxiety-option="unsure" class="pill-option calm-option">
+            <span class="flex min-w-0 items-center gap-3 text-left">
+              <span class="calm-option-icon" data-calm-option-icon="unsure"></span>
+              <span class="display-font text-[1.32rem] leading-[1.04] text-slate-950">I do not know, I just feel bad</span>
+            </span>
+            <span class="chevron" data-calm-chevron="unsure"></span>
+          </button>
+        </div>
+
+        <div class="reassure-card mt-7 flex items-center gap-3 rounded-[1.7rem] px-4 py-4">
+          <span class="calm-option-icon" data-calm-icon="shield"></span>
+          <div>
+            <p class="text-base font-semibold text-slate-900">You are safe here.</p>
+            <p class="text-sm leading-6 text-slate-600">We are here to help.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-bottom-nav></div>
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/calmFlow.js"></script>
+  </body>
+</html>

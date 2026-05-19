@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Session Feedback | Shvasa</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="text-slate-900" data-page="feedback">
+    <div class="ambient-gradient"></div>
+
+    <main class="mobile-stage mx-auto min-h-screen px-4 pb-10 pt-4">
+      <div data-topbar></div>
+
+      <section class="selection-shell mt-5 rounded-[2.35rem] px-5 py-6">
+        <div class="text-center">
+          <div class="lotus-halo lotus-halo--hero mx-auto">
+            <span class="brand-mark" data-feedback-icon="lotus"></span>
+          </div>
+          <p class="kicker mt-4 text-[11px]">Session feedback</p>
+          <h1 class="display-font mt-3 text-[3rem] leading-[0.94] text-slate-950">Do you feel better now?</h1>
+          <p class="mt-4 text-sm leading-7 text-slate-600">There is no wrong answer. Honest feedback helps Shvasa learn what supports you best.</p>
+        </div>
+
+        <div class="art-banner mt-6">
+          <img src="/assets/celestial-grove.svg" alt="Moonlit mountains, mist, and a quiet blue forest" class="banner-image" decoding="async" />
+        </div>
+
+        <div class="mt-7 grid gap-3">
+          <button data-feedback-option="better" class="feedback-choice feedback-choice--better rounded-[1.75rem] px-5 py-5 text-left text-emerald-900 transition hover:-translate-y-0.5">
+            <span class="calm-option-icon h-12 w-12"><span class="display-font text-lg">+</span></span>
+            <span class="display-font mt-4 block text-[1.8rem] leading-none font-semibold">Better</span>
+            <span class="mt-2 block text-sm leading-6">A little calmer than before</span>
+          </button>
+          <button data-feedback-option="same" class="feedback-choice feedback-choice--same rounded-[1.75rem] px-5 py-5 text-left text-slate-900 transition hover:-translate-y-0.5">
+            <span class="calm-option-icon h-12 w-12"><span class="display-font text-lg">=</span></span>
+            <span class="display-font mt-4 block text-[1.8rem] leading-none font-semibold">Same</span>
+            <span class="mt-2 block text-sm leading-6 text-slate-600">No real shift yet</span>
+          </button>
+          <button data-feedback-option="worse" class="feedback-choice feedback-choice--worse rounded-[1.75rem] px-5 py-5 text-left text-rose-900 transition hover:-translate-y-0.5">
+            <span class="calm-option-icon h-12 w-12"><span class="display-font text-lg">!</span></span>
+            <span class="display-font mt-4 block text-[1.8rem] leading-none font-semibold">Worse</span>
+            <span class="mt-2 block text-sm leading-6">Still intense or harder now</span>
+          </button>
+        </div>
+
+        <div id="feedback-response" class="mt-7"></div>
+      </section>
+    </main>
+
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/feedback.js"></script>
+  </body>
+</html>

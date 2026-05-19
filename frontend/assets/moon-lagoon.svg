@@ -1,0 +1,39 @@
+<svg width="1200" height="640" viewBox="0 0 1200 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F4FF"/>
+      <stop offset="0.58" stop-color="#E8F3FF"/>
+      <stop offset="1" stop-color="#DDEBFF"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(820 170) rotate(90) scale(110 110)">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.42" stop-color="#F2FCFF"/>
+      <stop offset="1" stop-color="#F2FCFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-80" y="-80" width="1360" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <rect width="1200" height="640" fill="url(#moon)"/>
+
+  <g filter="url(#blur)" opacity="0.54">
+    <ellipse cx="180" cy="566" rx="220" ry="74" fill="#D5E8FF"/>
+    <ellipse cx="600" cy="600" rx="420" ry="96" fill="#CAE3FF"/>
+    <ellipse cx="1000" cy="560" rx="236" ry="82" fill="#D7EFFF"/>
+  </g>
+
+  <path d="M0 422C88 390 170 366 250 300C310 252 366 176 434 184C500 192 540 280 616 286C692 292 756 224 830 214C916 202 996 262 1070 292C1118 310 1162 322 1200 326V514C1118 544 1042 562 922 574C806 586 704 582 592 572C466 560 354 548 242 570C154 588 80 610 0 638V422Z" fill="#B5C4F0" fill-opacity="0.84"/>
+  <path d="M0 486C100 450 184 438 282 444C380 450 470 476 560 486C670 498 772 486 872 458C986 426 1088 394 1200 372V640H0V486Z" fill="#9BB1E6" fill-opacity="0.62"/>
+
+  <path d="M88 500C188 478 276 470 372 478C472 486 560 512 654 520C770 530 878 514 1080 454" stroke="white" stroke-opacity="0.72" stroke-width="4" stroke-linecap="round"/>
+  <path d="M116 542C226 524 316 520 414 530C522 542 618 566 716 572C830 580 938 562 1060 518" stroke="#D8ECFF" stroke-width="3" stroke-linecap="round"/>
+
+  <g opacity="0.72">
+    <circle cx="206" cy="118" r="4.5" fill="white"/>
+    <circle cx="302" cy="198" r="3" fill="white"/>
+    <circle cx="986" cy="110" r="4.5" fill="white"/>
+    <circle cx="1050" cy="174" r="3" fill="white"/>
+  </g>
+</svg>

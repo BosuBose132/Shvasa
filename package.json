@@ -1,0 +1,52 @@
+{
+  "name": "shvasa",
+  "version": "1.0.0",
+  "description": "Shvasa is a mobile-first anxiety first-aid web application for fast calming flows and progress tracking.",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "nodemon backend/server.js",
+    "start": "node backend/server.js",
+    "seed": "node backend/seed/seed.js",
+    "build:css": "npx tailwindcss -c ./frontend/tailwind.config.js -i ./frontend/css/input.css -o ./frontend/css/output.css --minify",
+    "watch:css": "npx tailwindcss -c ./frontend/tailwind.config.js -i ./frontend/css/input.css -o ./frontend/css/output.css --watch",
+    "build:visuals": "vite build --config vite.visuals.config.mjs",
+    "watch:visuals": "vite build --watch --config vite.visuals.config.mjs",
+    "build:sand": "vite build --config vite.sand.config.mjs",
+    "watch:sand": "vite build --watch --config vite.sand.config.mjs",
+    "build:frontend": "npm run build:css && npm run build:visuals && npm run build:sand",
+    "prepare:public": "node scripts/prepare-public.mjs",
+    "build:deploy": "npm run build:frontend && npm run prepare:public"
+  },
+  "keywords": [
+    "anxiety",
+    "mental-health",
+    "express",
+    "tailwind",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "tailwindcss": "^3.4.17",
+    "three": "^0.184.0",
+    "vite": "^8.0.10"
+  }
+}

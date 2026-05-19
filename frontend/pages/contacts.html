@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trusted Contacts | Shvasa</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="pb-28 text-slate-900" data-page="contacts">
+    <div class="ambient-gradient"></div>
+    <main class="mx-auto min-h-screen max-w-5xl px-5 pb-10 pt-5 sm:px-6">
+      <div data-topbar></div>
+
+      <section id="lonely-panel" class="hidden glass-card mt-6 rounded-[2.25rem] p-6 sm:p-8">
+        <p class="kicker text-sm">Lonely mode</p>
+        <h1 class="display-font mt-3 text-3xl font-semibold text-slate-950">You do not have to figure out the perfect text.</h1>
+        <p class="mt-4 max-w-2xl text-sm leading-7 text-slate-600">
+          Copy one of these messages, send it to someone safe, and let simple human contact do the heavy lifting.
+        </p>
+      </section>
+
+      <section class="mt-6 grid gap-6 xl:grid-cols-[0.92fr_1.08fr]">
+        <article class="glass-card rounded-[2.25rem] p-6 sm:p-8">
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <p class="kicker text-sm">Trusted contacts</p>
+              <h2 class="display-font mt-3 text-2xl font-semibold text-slate-950">Keep support close</h2>
+            </div>
+          </div>
+
+          <div class="art-banner mt-5 rounded-[1.9rem]">
+            <img src="/assets/celestial-grove.svg" alt="Moonlit mountains and a calm forest at night" class="banner-image" decoding="async" />
+          </div>
+
+          <form id="contact-form" class="mt-6 space-y-4">
+            <input name="name" required placeholder="Name" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+            <input name="relationship" placeholder="Relationship" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+            <input name="phone" placeholder="Phone number" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+            <input name="email" placeholder="Email" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition" />
+            <select name="preferredChannel" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition">
+              <option value="text">Text</option>
+              <option value="call">Call</option>
+              <option value="email">Email</option>
+            </select>
+            <textarea name="note" rows="3" placeholder="Optional note" class="surface-field w-full rounded-2xl px-4 py-4 text-sm text-slate-900 outline-none transition"></textarea>
+            <button type="submit" class="primary-button w-full rounded-[1.5rem] px-5 py-4 text-sm font-semibold text-white transition hover:-translate-y-0.5">
+              Save trusted contact
+            </button>
+          </form>
+        </article>
+
+        <div class="space-y-6">
+          <section>
+            <div class="mb-4 flex items-center justify-between">
+              <h2 class="display-font text-2xl font-semibold text-slate-950">Ready-to-send messages</h2>
+            </div>
+            <div id="template-list" class="grid gap-4"></div>
+          </section>
+
+          <section>
+            <div class="mb-4 flex items-center justify-between">
+              <h2 class="display-font text-2xl font-semibold text-slate-950">Saved contacts</h2>
+            </div>
+            <div id="contact-list" class="grid gap-4"></div>
+          </section>
+        </div>
+      </section>
+
+      <button
+        id="lonely-finish"
+        type="button"
+        class="primary-button hidden mt-6 w-full rounded-[1.75rem] px-6 py-4 text-sm font-semibold text-white transition hover:-translate-y-0.5"
+      >
+        Finish this check-in
+      </button>
+    </main>
+
+    <div data-bottom-nav></div>
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/contacts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grounding | Shvasa</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="text-slate-900" data-page="grounding">
+    <div class="ambient-gradient"></div>
+    <main class="mobile-stage relative mx-auto min-h-screen px-4 pb-10 pt-4">
+      <div data-topbar></div>
+
+      <section class="guided-shell mt-6 text-center text-white">
+        <p class="kicker text-[11px]">5-4-3-2-1 grounding</p>
+        <h1 id="grounding-title" class="display-font mt-3 text-[3rem] leading-[0.94] text-white">Ground yourself in the room</h1>
+        <p id="grounding-subtitle" class="mx-auto mt-4 max-w-sm text-sm leading-7 text-white/74">One sense at a time. No pressure to do it perfectly.</p>
+
+        <div id="grounding-stage" class="guided-stage mt-8 text-left">
+          <div class="guided-meta">
+            <span id="grounding-progress">Step 1 of 5</span>
+            <span id="grounding-sense">Seeing · 0 of 5</span>
+          </div>
+
+          <div id="grounding-count-dots" class="guided-count-dots mt-5"></div>
+
+          <h2 id="grounding-prompt" class="display-font mt-6 text-[2.2rem] leading-[0.98] text-white">Look for five things you can see.</h2>
+          <p id="grounding-support" class="mt-3 text-sm leading-7 text-white/70">Start with color, shape, or light. Simple is enough.</p>
+
+          <div id="grounding-selected" class="guided-note mt-5">Tap a suggestion when you notice one, or just mark it silently.</div>
+          <div id="grounding-suggestions" class="guided-choice-grid mt-5"></div>
+
+          <button id="grounding-mark" type="button" class="primary-button mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-4 text-sm font-semibold text-white">
+            I found one
+          </button>
+        </div>
+
+        <div class="mt-6 flex justify-center">
+          <div class="cycle-pill">
+            <span id="grounding-step-pill">Sense 1 of 5</span>
+            <span class="cycle-dots" id="grounding-step-dots"></span>
+          </div>
+        </div>
+
+        <div class="mt-6 grid gap-3">
+          <button id="grounding-soften" type="button" class="secondary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-slate-700">
+            Give me a gentler cue
+          </button>
+          <button id="grounding-skip" type="button" class="secondary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-slate-700">
+            Skip this sense
+          </button>
+        </div>
+
+        <a href="/pages/crisis-support.html" class="guided-support-link mt-5 inline-flex">Need urgent help now?</a>
+
+        <div id="grounding-complete" class="guided-complete hidden mt-8">
+          <div class="guided-stage text-left">
+            <p class="kicker text-[11px]">Grounding complete</p>
+            <h2 class="display-font mt-3 text-[2.4rem] leading-[0.98] text-white">Nice work coming back to the room.</h2>
+            <p class="mt-4 text-sm leading-7 text-white/70">Even a small drop in intensity matters. Keep the next step gentle.</p>
+            <div class="mt-6 grid gap-3">
+              <a id="grounding-continue" href="/pages/session-feedback.html" class="primary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-white">
+                Go to feedback
+              </a>
+              <a href="/pages/sand-therapy.html?mode=gentle" class="secondary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-slate-700">
+                Try sand therapy
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/grounding.js"></script>
+  </body>
+</html>

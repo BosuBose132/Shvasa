@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shvasa | Breathing</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="text-slate-900" data-page="breathing">
+    <div class="ambient-gradient"></div>
+
+    <main class="mobile-stage relative mx-auto min-h-screen px-4 pb-8 pt-4">
+      <div data-topbar></div>
+
+      <section id="breathing-surface" class="relative z-10 mt-6 text-center text-white">
+        <h1 id="breathing-title" class="display-font text-[3.3rem] leading-none text-white">Breathe in</h1>
+        <p id="breathing-timing" class="mt-4 text-sm tracking-[0.12em] text-white/80">4s inhale • 2s hold • 6s exhale</p>
+
+        <div class="progress-wave"></div>
+
+        <div class="orb-shell mt-10">
+          <div id="breath-circle" class="breath-circle">
+            <div class="orb-copy">
+              <p id="breathing-cue" class="display-font text-[2.4rem] leading-none text-white">Breathe in</p>
+            </div>
+          </div>
+        </div>
+
+        <p id="breathing-subtitle" class="mt-8 text-base leading-7 text-white/84">Match the circle. Nothing else to solve right now.</p>
+        <p id="breathing-support" class="mx-auto mt-2 max-w-xs text-sm leading-7 text-white/70">Your body is trying to protect you. We are only asking it to soften a little.</p>
+
+        <div class="mt-8 flex justify-center">
+          <div class="cycle-pill">
+            <span id="breathing-progress">Cycle 1 of 6</span>
+            <span class="cycle-dots" id="breathing-dots">
+              <span class="cycle-dot is-active"></span>
+              <span class="cycle-dot"></span>
+              <span class="cycle-dot"></span>
+              <span class="cycle-dot"></span>
+              <span class="cycle-dot"></span>
+              <span class="cycle-dot"></span>
+            </span>
+          </div>
+        </div>
+
+        <div class="mt-10 space-y-3">
+          <button id="breathing-finish" type="button" class="footer-pill px-6 py-4 text-base font-semibold">
+            End Session
+          </button>
+          <a id="breathing-secondary" href="/pages/session-feedback.html" class="secondary-button hidden w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-slate-700">
+            Need more grounding?
+          </a>
+          <button id="breathing-start" type="button" class="hidden"></button>
+          <button id="breathing-skip" type="button" class="hidden"></button>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/breathing.js"></script>
+  </body>
+</html>

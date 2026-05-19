@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sand Garden | Shvasa</title>
+    <link rel="stylesheet" href="/css/output.css" />
+  </head>
+  <body class="text-slate-900" data-page="sand-therapy">
+    <div class="ambient-gradient"></div>
+
+    <main class="mx-auto min-h-screen max-w-6xl px-4 pb-10 pt-4 sm:px-6">
+      <div data-topbar></div>
+
+      <section class="sand-shell mt-6">
+        <div class="text-center">
+          <p class="kicker text-[11px]">Sand garden</p>
+          <h1 id="sand-title" class="display-font mt-3 text-[3rem] leading-[0.94] text-white">Trace the sand slowly.</h1>
+          <p id="sand-subtitle" class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-white/74">No words. No fixing. Just motion, texture, and one quieter minute.</p>
+        </div>
+
+        <div class="sand-stage mt-8">
+          <div class="sand-toolbar" id="sand-toolbar">
+            <button type="button" data-sand-tool="rake" class="sand-tool is-active">Rake</button>
+            <button type="button" data-sand-tool="rings" class="sand-tool">Rings</button>
+            <button type="button" data-sand-tool="dune" class="sand-tool">Lift</button>
+            <button type="button" data-sand-tool="smooth" class="sand-tool">Smooth</button>
+          </div>
+
+          <div class="sand-canvas-shell mt-4">
+            <div id="sand-canvas" class="sand-canvas"></div>
+            <div class="sand-overlay-copy">
+              <p id="sand-tool-hint" class="sand-tool-hint">Draw slowly. Let your hand lead.</p>
+            </div>
+          </div>
+
+          <div class="sand-metric-grid mt-4">
+            <article class="sand-metric">
+              <span class="sand-metric-label">Strokes</span>
+              <strong id="sand-strokes" class="sand-metric-value">0</strong>
+            </article>
+            <article class="sand-metric">
+              <span class="sand-metric-label">Most used</span>
+              <strong id="sand-most-used" class="sand-metric-value">Rake</strong>
+            </article>
+            <article class="sand-metric">
+              <span class="sand-metric-label">Rhythm</span>
+              <strong id="sand-rhythm" class="sand-metric-value">Slow</strong>
+            </article>
+          </div>
+
+          <div id="sand-support-note" class="guided-note mt-4">No goal. Just motion and breath.</div>
+
+          <div class="mt-5 grid gap-3 md:grid-cols-2">
+            <button id="sand-reset" type="button" class="secondary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-slate-700">
+              Smooth the sand
+            </button>
+            <button id="sand-finish" type="button" class="primary-button inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-sm font-semibold text-white">
+              End session
+            </button>
+          </div>
+
+          <a href="/pages/crisis-support.html" class="guided-support-link mt-5 inline-flex">Need urgent help now?</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast-root"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/generated/shvasa-visuals.js"></script>
+    <script src="/js/generated/sand-therapy.js"></script>
+    <script src="/js/sandTherapyPage.js"></script>
+  </body>
+</html>
