@@ -1,6 +1,9 @@
-# SafeMinute
+# Shvasa
 
 SafeMinute is a mobile-first anxiety first-aid application built for immediate emotional support in 60 to 180 seconds. Instead of long-form meditation, it focuses on what the user is feeling right now and routes them into a short, personalized calming flow.
+
+## Try the app 
+https://shvasa-topaz.vercel.app/pages/dashboard.html
 
 ## What is included
 
